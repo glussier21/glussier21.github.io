@@ -1,0 +1,44 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] epcor case study
+[li] Design, UI/UX, client project
+[h4] EPCOR Case Study
+[h6] Problem statement written by EPCOR:
+[p] Rather than calling 311 for drainage emergencies, EPCOR customers in Edmonton will now have a single point of contact phone number, effective Dec. 1, 2019. The need to update web content to reflect this important change presents an opportunity to address issues and improve the user experience of EPCOR.com’s current navigation and site structure, specific to its ‘contact us’ information.
+[h6] About the project
+[p] My agency was asked to perform a site audit, identify current paint points, and design a recommended
+[p] solution which my team of developers would program and implement. This solution would be delivered to the client within a span of a few months. I was the lead designer, and I worked primarily with a senior UX strategist (who acted as PM), and one developer.
+[h6] Process
+[li] Employ design thinking methodology
+[p] Use empathy to try our best to understand the needs of different user groups
+[p] Conduct site audit of EPCOR’s contact pages and identifying primary opportunities for improvement
+[p] Conduct industry research, within and external to utility company space, and review their approaches to emergency contact information
+[p] Provide high-level recommendations on how to proceed, informed by our research.
+[h6] Outcome
+[p] Handoff included a style guide, packaged code and maintenance guidelines.
+[h6] User testing
+[p] User testing was used to identify pain points on EPCOR’s current solution for their contact information.
+[p] EPCOR provided us with users, who were mainly friends and family of current employees. Due to the testers living in other cities, accommodations had to be made to our previous plan.
+[p] Rather than book one-on-ones with all users, we set up screensharing permissions and did user testing over the phone.
+[p] Below is an example of the notes taken during the screen sharing sessions:
+[img] uploads/2021/11/epcor-1-1024x815.png | alt=
+[h6] Observations
+[p] Based on our observations during user testing, we came up with three main problem areas:
+[li] Issues presented due to EPCOR’s dependency on location services working accurately
+[li] There are too many places where contact information resides, users have difficulty finding the ‘correct’ contact page.
+[li] These issues are exacerbated when individuals were presented with the scenario that they were having an emergency (flood, sewage, power outage, etc.) and users felt stressed when they were unable to find emergency contact information right away.
+[h6] Recommendations
+[li] Our recommendation for a first step was to move away from location-targeting for contact information, to ensure that users are able to find accurate information quickly.
+[li] We recommended one singular, central contact page with a tabbed view of different locations/service areas.
+[li] Rather than have a separate page for emergency contact information, we recommended including it in the new tabbed page, with a hierarchical view of who to contact in the event of an emergency using an accordion or drop-down system.
+[h6] Design inspiration & idea generation
+[img] uploads/2021/11/inspo-1024x568.png | alt=
+[h6] Initial mockups (desktop)
+[img] uploads/2021/11/mockups2-912x1024.png | alt=
+[h6] Initial mockups (mobile)
+[img] uploads/2021/11/mocksz-889x1024.png | alt=
+[h6] Style guide submitted to EPCOR
+[img] uploads/2021/11/2021-12-10_11-37-55-1024x456.png | alt=
+[h6] Final design
+[img] uploads/2021/11/epcor311-1024x795.png | alt=
+[embed] https://video.wixstatic.com/video/05c081_1f08f8fe30b844548835cfdf1af988ea/720p/mp4/file.mp4

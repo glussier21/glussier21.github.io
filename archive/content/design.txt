@@ -1,0 +1,49 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h2] Design
+[li] All design
+[li] Illustration
+[li] UI/UX
+[li] academic project
+[li] personal project
+[li] client project
+[img] uploads/elementor/thumbs/CPSA-1-pj25qe31lwdbid3okpdsarxy84md2ml4avdt791x9c.png | alt=CPSA web & print illustrations
+[p] Design, Illustration, client project
+[h2] CPSA web & print illustrations
+[p] Web & print illustrations and document redesign done for the College of Physicians and Surgeons of Alberta following their brand refresh of 2019.
+[p] Read More
+[img] uploads/elementor/thumbs/1-IHI5oR_Hocax3nyuK-t-Q-pgk6s5z996ppjic8o92a2fw9f45auiu2nfvosec23k.png | alt=pill popper: concept app
+[p] Design, UI/UX, academic project
+[h2] pill popper: concept app
+[p] A concept app based on the problem statement "How might we motivate young adults to adhere to medication schedules?"
+[p] Read More
+[img] uploads/elementor/thumbs/airbnb-pgk1flrj61413c1o3ikprj7sef9ayrdnuclqgpuisg.png | alt=airbnb usability audit
+[p] Design, UI/UX, academic project
+[h2] airbnb usability audit
+[p] Using a the Nielsen-Molich heuristic evaluation and Krug-style usability testing, in this project I did an in-depth usability analysis of the popular vacation-booking website, Airbnb.
+[p] Read More
+[img] uploads/elementor/thumbs/esosorttttt-pgk9l7mny11dmfkcmxgh3xy4ca3sb5zajkks18ih7k.png | alt=esosort conference
+[p] Design, UI/UX, client project
+[h2] esosort conference
+[p] In this client project myself and one other developer were tasked with transforming what was supposed to be an in-person conference, into a virtual one.
+[p] Read More
+[img] uploads/elementor/thumbs/epcor311-pgk95uxkbg0rzpv6aajudtf31pryl514fkz9uj9yu8.png | alt=epcor case study
+[p] Design, UI/UX, client project
+[h2] epcor case study
+[p] In this project, my agency was contracted by EPCOR to design a solution that would help their users find accurate contact information based on their location.
+[p] Read More
+[img] uploads/elementor/thumbs/mockup-pg7ko7ahijl1hgo3ar5x8sk0h16fpkjx0j87i1mg0w.png | alt=critical interactions
+[p] Design, UI/UX, academic project
+[h2] critical interactions
+[p] The following is an investigation into the nature of digital relationships and how we might use online platforms to reinforce or discover new, meaningful connections.
+[p] Read More
+[img] uploads/elementor/thumbs/iPhone-XS-isometric-onfloor-Mockup-pg7ko7ahijl1hgo3ar5x8sk0h16fpkjx0j87i1mg0w.png | alt=marathon challenge
+[p] Design, UI/UX, academic project
+[h2] marathon challenge
+[p] In this project we designed a single-purpose app where the user would be rewarded with free Booster Juice smoothies over the course of training for a marathon.
+[p] Read More
+[img] uploads/elementor/thumbs/Screen-Shot-2021-11-13-at-9.13.49-PM-pg7ko5et4vigu8qtlqco3t13a9fpa6cgc9x8jhp8dc.png | alt=stamp collection
+[p] Design, Illustration, academic project
+[h2] stamp collection
+[p] In this self-directed project I designed and illustrated a set of stamps, as well as a booklet and promotional material, celebrating Canadian female Indigenous artists.
+[p] Read More

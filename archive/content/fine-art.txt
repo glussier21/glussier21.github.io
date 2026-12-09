@@ -1,0 +1,18 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h2] Fine art
+[li] All fine art
+[li] academic project
+[li] personal project
+[li] painting
+[li] mixed media
+[img] uploads/elementor/thumbs/05c081_51051c5961374d6b8924049015b42b74_mv2_d_3568_2784_s_4_2-pg7toxl8l246fqza3mcz5cjsi6mfx6plbsu14e54f4.webp | alt=navigating unsteadiness
+[p] Fine art, painting, personal project
+[h2] navigating unsteadiness
+[p] Navigating Unsteadiness was my first solo show held at the Centre for Creative Arts in Grande Prairie, AB. It featured work created during my final year in my Bachelor of Fine Arts.
+[p] Read More
+[img] uploads/elementor/thumbs/glimjpse-1-pg7q9to7h7l7ubsvywn12wxfmfessaz6qgvncqodcw.png | alt=glimpse
+[p] Fine art, painting, personal project
+[h2] glimpse
+[p] Glimpse (alternatively titled Socially Acceptable Places to Cry) is a solo show currently touring Alberta through the Traveling Regional Exhibition Program (TREX). It was commissioned by the Art Gallery of Grande Prairie.
+[p] Read More

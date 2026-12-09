@@ -1,0 +1,49 @@
+[p] Skip to content
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] Firefox 106 Onboarding
+[li] Design, professional project, UI/UX
+[h4] Firefox 106 Onboarding
+[h6] Problem statement
+[p] Firefox's Major Release (v. 106) should be redesigned to accommodate more steps in the on-boarding flow, as well as increase the participation of users in the calls to action.
+[h6] About the project
+[p] I was the lead designer for this project, working closely with a team of engineers and a project manager. There were a number of stakeholders, each responsible for different steps of the flow.
+[p] Some design work had already been done by an agency that was contracted, however their contract ended before any designs could be passed over.
+[h6] Process
+[li] Determine primary concerns regarding the previous on-boarding designs.
+[li] Take over from previous agency that was contracted.
+[li] Consult with stakeholders and engineers to finalize requirements for each step.
+[li] User test initial designs to ensure clarity and identify early problems.
+[li] Work with content design to create clear and concise copy for each step.
+[li] Consult the a11y team early so any accessibility issues can be fixed quickly.
+[li] Create imagery to support the primary copy on each step.
+[li] Present designs to senior leadership to get approval before launch.
+[h6] Concerns with on-boarding pre-106
+[p] Let me be clear, there was nothing “wrong” about the designs before Firefox version 106. But they had not been refreshed in a while, and there was some concern that the steps were difficult to find (the primary call to action was in the bottom right corner.)
+[img] uploads/2023/06/Screenshot-2023-06-14-at-7.34.11-PM-1024x705.png | alt=
+[h6] Prior work
+[p] Some initial brainstorming had been done by the previous agency, in consultation with the marketing team who are currently working on an updated brand toolkit for Firefox. These are some of their initial designs.
+[img] uploads/2023/06/Screenshot-2023-06-14-at-7.32.18-PM-1024x868.png | alt=
+[h6] Brainstorming
+[p] Due to the initial designs from the agency, myself and my project manager wanted to keep as much work as possible. We decided that the split layout felt fresh, and gave us the opportunity to change the imagery for each step. This would make each step more engaging, rather than just the copy changing from screen to screen. However, it took a lot of work to come to this conclusion.
+[img] uploads/2023/06/Screenshot-2023-06-14-at-7.44.48-PM-1024x635.png | alt=
+[h6] Limitations
+[p] One limitation we came across was that engineering would prefer if we have the same designs for both new users and existing users. This would ensure fewer bugs and code changes in the future once the steps are ultimately edited.
+[p] We user tested this screens many times; initially to test the locations of the buttons, which copy users found to be most understandable, and to see if the flow felt too long. We also engaged with the a11y team at this point, to make sure any button or background placement would make the usability difficult for those using assistive tech.
+[img] uploads/2023/06/Screenshot-2023-06-14-at-7.40.47-PM-1024x512.png | alt=
+[h6] Final layout
+[p] The final layout was a split view, left hand image with copy in the middle of the right screen and with a primary CTA below the body copy, and a secondary CTA in the bottom right corner that would act as a “next” button.
+[img] uploads/2023/06/Screenshot-2023-06-14-at-7.38.26-PM-1024x361.png | alt=
+[h6] Illustration styles
+[p] Multiple rounds of product reviews were held to determine the new direction for illustrations. At first, we were in the process of hiring an illustrator to do this work for us. However, the budget fell through and we had to go back to step 1. Since I revealed that I had some illustration skill, I was tasked with coming up with original images for each on-boarding step.
+[img] uploads/2023/06/Screenshot-2023-06-14-at-7.50.14-PM-1024x509.png | alt=
+[h6] Final illustrations
+[p] Stakeholders and other designers decided on images of people (showing as little technology as we could) but with a hand-drawn feel. This was the final set of illustrations that I presented, and that were eventually approved.
+[img] uploads/2023/06/finalillustrations-1024x199.png | alt=
+[h6] Final flow
+[p] Due to elements beyond our control, certain steps in the on-boarding process were discontinued, meaning that not all of the illustrations created could be used.
+[link] https://www.mozilla.org/en-CA/firefox/new/
+[p] If you’d like to see the on-boarding yourself, either download Firefox, or if you already have it installed, type about:welcome in the URL bar!
+[img] uploads/2023/06/Frame-8195-1-1024x310.png | alt=
+[h6] Mockup
+[img] uploads/2023/06/67-1-1024x702.png | alt=

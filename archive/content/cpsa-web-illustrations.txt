@@ -1,0 +1,19 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] CPSA web & print illustrations
+[li] Design, Illustration, client project
+[h4] CPSA: College of Physicians and Surgeons of Alberta
+[link] https://cpsa.ca/
+[p] Over the course of a year, I was contracted by CPSA to update some of their web content, documentation, and print material. They recently went through a re-branding, and needed to bring their current site and marketing collateral up to the new standards. This meant revisiting lots of prior web illustrations, as well as creating new ones. It also meant the occasional document reformat, as many of the PDFs are available to download on the site as well. I also was able to design some marketing postcards, posters, and flyers. Enjoy!
+[img] uploads/2022/01/GraduationAd-03.png | alt=GraduationAd-03
+[img] uploads/2022/01/accreditationprocess_mock1.png | alt=accreditationprocess_mock1
+[img] uploads/2022/01/AMSCAR-ad-final.png | alt=AMSCAR-ad-final
+[img] uploads/2022/01/CAPA-Ad-02.png | alt=CAPA-Ad-02
+[img] uploads/2022/01/ConsultationProcess-42.png | alt=ConsultationProcess-42
+[img] uploads/2022/01/Council-election.png | alt=Council election
+[img] uploads/2022/01/Option2Mockup.png | alt=Option2Mockup
+[img] uploads/2022/01/CPSA_ElectionGraphic_Round2-03.png | alt=CPSA_ElectionGraphic_Round2-03
+[img] uploads/2022/01/Ladder-Revised-05.png | alt=Ladder-Revised-05
+[img] uploads/2022/01/OperatingBudgetWhiteBackground.png | alt=OperatingBudgetWhiteBackground
+[p] Load More
+[p] End of Content.

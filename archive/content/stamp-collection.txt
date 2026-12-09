@@ -1,0 +1,50 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] stamp collection
+[li] Design, Illustration, academic project
+[h4] Celebrating Canadian female Indigenous Artists
+[p] This was a self-directed project where I designed and illustrated a set of stamps, as well as a booklet and promotional material, celebrating Canadian female Indigenous artists for an illustration class in my Bachelor of Design.
+[h6] rationale
+[p] I chose this topic because I am a member of the Métis Nation of Alberta.
+[p] I am lucky enough that I was able to receive an Indigenous scholarship for this academic school year, and so to honour this privilege I wanted to commemorate Indigenous artists who came before me.
+[p] I chose the colour palette based on the colours of the respective paintings.
+[p] To create the illustration I included components of all of the paintings to create a landscape. In this way, all of the artists are represented.
+[p] I started the project by creating a mood board of all of the artists and their various paintings, but ended up creating the illustration based on one of the paintings in particular.
+[p] Originally I wanted to illustrate a portrait of each artist in the style of their work, however after trying a few times I realized that the set of stamps didn’t look cohesive, as it looked as if someone different had designed each stamp.
+[p] Instead, I chose to illustrate each artist in a very minimal style, and then design the background and their clothes in a similar way as their own paintings.
+[h6] ideation
+[p] First, I created moodboards based on the artist’s paintings to determine the colour palette and overall style of each stamp.
+[p] Previous
+[p] Next
+[h6] initial sketches
+[p] I then did some sketches of the artist’s likeness and started trying to incorporate their work into the overall composition.
+[img] uploads/2021/11/Untitled_Artwork-35-2-768x1024.png | alt=
+[h6] refined sketches
+[p] Below are the refined line drawings that would go on to become the basis of the stamp’s design.
+[img] uploads/2021/11/refinedsketches-01-1024x663.png | alt=
+[img] uploads/2021/11/refined2-07-3-1024x195.png | alt=
+[h6] refined illustrations
+[p] Below is the integration of the line drawings coupled with the simplified illustrated style of each artist.
+[p] Previous
+[p] Next
+[h6] background illustration
+[p] For the stamp booklet I needed something to tie everything together, and to make. cohesive booklet. I decided to try to incorporate all of the elements into a Canadian landscape.
+[img] uploads/2021/11/BACKGROUNDSTAMPS-1-1024x634.png | alt=
+[h6] final iteration
+[p] Below is the final designed booklet of stamps, as well as an informational poster about the project.
+[p] Previous
+[p] Next
+[img] uploads/2021/11/GRADSHOWstamps-2-685x1024.png | alt=
+[img] uploads/2021/11/Screen-Shot-2021-11-13-at-9.13.49-PM-1024x570.png | alt=
+[p] All artwork is courtesy of each artist’s respective website.
+[p] ​To find out more, please visit:
+[link] http://www.odjig.com/
+[p] Daphne Odjig: www.odjig.com
+[link] http://www.nancydesjarlais.blogspot.com/
+[p] ​Nancy Desjarlais: www.nancydesjarlais.blogspot.com
+[link] http://www.simonemcleodblog.blogspot.com/
+[p] ​Simone McLeod: www.simonemcleodblog.blogspot.com
+[link] http://www.dorsetfinearts.com/kenojuak-askhevak
+[p] ​Kenojuak Ashevak: www.dorsetfinearts.com/kenojuak-askhevak
+[link] http://www.christibelcourt.com/
+[p] ​Christi Belcourt: www.christibelcourt.com

@@ -1,0 +1,8 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] esosort conference
+[li] Design, UI/UX, client project
+[h4] eSOSORT Conference
+[p] Full case study coming soon!
+[p] In the meantime, enjoy this video walkthrough of the final deliverable (minus some behind-the-paywall-content.)
+[embed] https://player.vimeo.com/video/655102918?autoplay=1&color&autopause=0&loop=0&muted=0&title=0&portrait=0&byline=0#t=

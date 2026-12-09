@@ -1,0 +1,49 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] glimpse
+[li] Fine art, painting, personal project
+[h4] Glimpse (Alternatively titled Socially Acceptable Places to Cry)
+[link] https://www.affta.ab.ca/trex
+[link] https://aggp.ca/exhibitions-collections/travelling/
+[p] Glimpse (alternatively titled Socially Acceptable Places to Cry) is a show currently touring Alberta through the Travelling Regional Exhibition Program (TREX) funded by the Alberta Foundation for the Arts. It was commissioned by the Art Gallery of Grande Prairie and will remain in circulation until the end of 2022.
+[link] https://aggp.ca/wp-content/uploads/2020/10/Final-Combined-Guides-2.pdf
+[p] You can read the full exhibition guide here. You can view other TREX exhibitions by visiting the Art Gallery of Alberta website.
+[img] uploads/2021/11/Screen-Shot-2021-03-09-at-11_02_34-PM_pn-661x1024.webp | alt=
+[p] Excerpt from the exhibition guide
+[p] Meaningful photographs, gestural paint marks, collage, bold colours, poetry, and sweeping handwritten text are all manifestations of expression that allows Lussier to claim these moment-in-time spaces as her own. One may glimpse the origin poems within each painting of this exhibition and seek to understand the core emotion or sentiment behind each one, we have all been there – perhaps not physically, but mentally. These fifteen artworks are a deeply personal exploration ofbeing aware and taking ownership over one’s mental health.
+[p] Gallery view
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW17-copy-scaled-ph1vqofk7ufq1yt5ex1ih5x9smzrnvt52j1b4fzq0g.jpg | alt=Lussier_TREX_NEW17 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW16-copy-scaled-ph1vq1vfntkubbpx2nagtbm7je2yj5bkzfdnlsx65s.jpg | alt=Lussier_TREX_NEW16 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW15-copy-scaled-ph1vph6zhgsj7wjyfecoagu2gwwvtt1hkl0z1prtyo.jpg | alt=Lussier_TREX_NEW15 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW13-copy-scaled-ph1vp09w2g5dex8j671e1l3rrz89z96bi9a8eqgx2o.jpg | alt=Lussier_TREX_NEW13 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW12-copy-scaled-ph1vogja2xecn417dgi83833avxkhlzyfjl1bxa6pc.jpg | alt=Lussier_TREX_NEW12 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW11-copy-1-scaled-ph1vnxqia8om6wsif8dopctvf6i87nxboyjbqe225s.jpg | alt=Lussier_TREX_NEW11 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW10-copy-scaled-ph1vnd223vwb3hmjrzfw6i1qcpc5ibn8a46n6awpyo.jpg | alt=Lussier_TREX_NEW10 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW9-copy-scaled-ph1vmrfrqp2poghya83h35i4ouapla9ej56h4xsrxs.jpg | alt=Lussier_TREX_NEW9 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW8-copy-1-scaled-ph1vmbgiiigu7355vj6terjalahgyfhysy37z8ggvk.jpg | alt=Lussier_TREX_NEW8 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW7-copy-1-scaled-ph1vlrpwizptf9xu2snngeim476rgsblq8e0wf9qi8.jpg | alt=Lussier_TREX_NEW7 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW6-copy-scaled-ph1vl9uyx51daonrz2xqn10utvmsejcpbrzss607sg.jpg | alt=Lussier_TREX_NEW6 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW5-copy-1-scaled-ph1vks01bacx63dpvd7ttnj3jk2tcadsxblknwqp2o.jpg | alt=Lussier_TREX_NEW5 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW3-copy-scaled-ph1vkcym9xsc0bzkb6psprbq1e4xx4q3j95szhczu8.jpg | alt=Lussier_TREX_NEW3 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW2-copy-1-scaled-ph1vjw1iux567co51zeigvlfcggc2kuxgxf2ci22y8.jpg | alt=Lussier_TREX_NEW2 copy
+[img] uploads/elementor/thumbs/Lussier_TREX_NEW1-copy-scaled-ph1vjcawvee5fjgt98vciikqvd5mkxoke7pv9ovckw.jpg | alt=Lussier_TREX_NEW1 copy
+[p] Previous
+[p] Next
+[p] Poems
+[img] uploads/elementor/thumbs/Almost_There_Poem-ph1vw8n6nk1sqwqbxtl1q9egbpky7evyu1zqcdqv74.png | alt=Almost_There_Poem
+[img] uploads/elementor/thumbs/Burning_Hands_Poem-ph1vwrfyg8rj73z0w1pl44no7f0ahcylkn1fxwyzqo.png | alt=Burning_Hands_Poem
+[img] uploads/elementor/thumbs/Car_Radio_Poem-ph1vxjn459u4veu2bdwe6xji0z5awa2joim0c7t6k0.png | alt=Car_Radio_Poem
+[img] uploads/elementor/thumbs/Happy_Tears-ph1vxyoj6meq1687vkefatqvj536bfq92l1s0n6vsg.png | alt=Happy_Tears
+[img] uploads/elementor/thumbs/Help_Me_Forget_Poem-ph1vym6hxhaw3fa32ck3j5tedrvcnvbjhtcx0k81gw.png | alt=Help_Me_Forget_Poem
+[img] uploads/elementor/thumbs/Imperfect_Practice-ph1vz5x3x01wv8hev339hiu2uv625ihwkj243deru8.png | alt=Imperfect_Practice
+[img] uploads/elementor/thumbs/Imposter_Syndrome_Poem-ph1vzkyiycmi0zvkf9lalf1gd13xko5lylhvrssh2o.png | alt=Imposter_Syndrome_Poem
+[img] uploads/elementor/thumbs/Less_Alone_Poem-ph1vzz23sv5sv5b34xop4thd9t6fs4pl0ja5yy7khc.png | alt=Less_Alone_Poem
+[img] uploads/elementor/thumbs/Lucky_Pennies_Poem-ph1w0d5ondp3paqluls3o7xa6l8xzl9k2h2g63mnw0.png | alt=Lucky_Pennies_Poem
+[img] uploads/elementor/thumbs/Rituals_Poem-ph1w0qbfb2747u7hprgvn4lqhzg2zcpssa78vz35gw.png | alt=Rituals_Poem
+[img] uploads/elementor/thumbs/Semi-Private_Poem-ph1w14f05kqf1zn0ffka6j1neril6t9ru7zj34i8vk.png | alt=Semi-Private_Poem
+[img] uploads/elementor/thumbs/Stay_Home_Poem-ph1w1ke9drcajczsu4gxux0hibbtto17kf2s8tujxs.png | alt=Stay_Home_Poem
+[img] uploads/elementor/thumbs/Unlucky_Pennies_Poem-ph1w244vda3bb674mv03ta15zemjbb7kn4rzbn1ab4.png | alt=Unlucky_Pennies_Poem
+[img] uploads/elementor/thumbs/Weightless_Poem-ph1w2lzsz4rrfrh6qkq0mnix9q6idk6h1l67fwat0w.png | alt=Weightless_Poem
+[img] uploads/elementor/thumbs/White_Coats_Poem-ph1w31180hcclivcar81qjqarw4dspu6fnlz4boi9c.png | alt=White_Coats_Poem
+[p] Previous
+[p] Next

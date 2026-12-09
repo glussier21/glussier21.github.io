@@ -1,0 +1,25 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h2] Hi! I'm Gabrielle.
+[img] uploads/elementor/thumbs/Lussier_headshot_2-pi3zox2yh96f23wu0s60m8j3vl0uxvehz7o9uin0j4.png | alt=Lussier_headshot_2
+[p] Pleased to meet you! My name is Gabrielle Lussier and I go by she/her pronouns.
+[link] http://www.treaty8.ca/
+[link] https://albertametis.com/
+[link] https://www.ealt.ca/indigenous-connections-blog-list/amiskwaciy-wskahikan-edmonton-history
+[p] A little about me: I grew up in Northern Alberta in Treaty 8 Territory, and am of French Canadian and Indigenous heritage. I’m a proud member of the Métis Nation of Alberta, and I’ve lived in amiskwaciy-wâskahikan (Edmonton) for the past 5 years, and consider it my home.
+[link] https://www.ualberta.ca/art-design/undergraduate-programs/bfa-art-and-design.html
+[link] https://www.ualberta.ca/art-design/undergraduate-programs/bachelor-of-design/index.html
+[link] https://www.ualberta.ca/index.html
+[link] https://www.youraga.ca/exhibitions/glimpse
+[p] I received my Bachelor of Fine Arts and my Bachelor of Design from the University of Alberta in 2017 and 2019, respectively. I currently work as a UX designer, but I also have a strong fine art practice (with a show currently touring Alberta—check out my art page to learn more).
+[link] https://www.usertesting.com/blog/how-ideo-uses-customer-insights-to-design-innovative-products-users-love
+[link] https://www.perlego.com/book/781181/the-design-activists-handbook-how-to-change-the-world-or-at-least-your-part-of-it-with-socially-conscious-design-pdf?utm_source=google&utm_medium=cpc&gclid=CjwKCAiAzrWOBhBjEiwAq85QZyz0xhRk5tUNDFRSwYhB-feRUjMzDiKhOs13XB4evuNms6UsMjQ4ZhoCC-4QAvD_BwE
+[p] My design practice is rooted in human-centred design principals, accessible and inclusive design, as well as design informed by advocacy and activism. My most meaningful work comes from amplifying the voices of marginalized populations and BIPOC communities.
+[link] https://www.instagram.com/p/CEk3StQAmAs/
+[p] My fine art practice revolves around themes such as the juxtaposition of private emotion and public space, creating tangible remnants of fleeting moments, and the personal experiences of mental health ramifications. These concepts are expressed through poetry, abstract painting, photography, and mixed media.
+[link] https://www.instagram.com/p/B7g_pP_lwCl/
+[link] https://www.goodreads.com/gbrielle
+[link] https://www.instagram.com/p/CVvUR6vL6yW/
+[p] Besides art and design, in my spare time I enjoy playing soccer (although an ACL reconstruction has put that on hold), dystopian fiction, New York Times crossword puzzles, turtlenecks, and Oxford commas. Oh, and if you couldn’t already tell, I love the colour yellow (and even have a yellow car to prove it.)
+[p] Thanks for stopping by.
+[p] View my resume

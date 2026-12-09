@@ -1,0 +1,9 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h2] Pleased to meet you!
+[h1] My name is Gabrielle Lussier and I’m an artist and designer practicing in Edmonton, AB.​
+[h2] Pleased to meet you! My name is Gabrielle Lussier and I’m an artist and designer practicing in Edmonton, AB.​
+[h4] Welcome to my home on the internet. Make yourself comfortable, and I hope you enjoy your stay.
+[h2] Pleased to meet you! My name is Gabrielle Lussier and I’m an artist and designer practicing in Edmonton, AB.​
+[h5] Welcome to my home on the internet. Make yourself comfortable, and I hope you enjoy your stay.
+[img] uploads/2021/01/gcircle-1.png | alt=

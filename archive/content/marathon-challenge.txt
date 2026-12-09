@@ -1,0 +1,123 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] marathon challenge
+[li] Design, UI/UX, academic project
+[h4] Navigating Unsteadiness
+[h6] project brief
+[p] Booster Juice serves a health conscious clientele. They’ve decided that they’d like to to promote healthy eating and healthy living with a Marathon Challenge.
+[p] This was an assignment given to myself and a group partner during the final year of my Bachelor of Design. The assignment for a single-purpose app gave the following as parametres:
+[li] Reward the user with a free snack-sized drink after running a 5km and 10km
+[li] Reward the user with a smoothie of choice after running a half-marathon (20km)
+[li] Reward the user with a smoothie and menu item of coice after running a marathon (40km)
+[p] The purpose of this assignment was to use design thinking methodology to come up with a viable solution, and demonstrate our idea as a final clickable protoype.
+[h6] persona
+[p] Meet Allison.
+[img] uploads/2021/11/mobile.png | alt=
+[p] She’s just started taking up running, and is planning on running a 5km race in a few months. Her ultimate goal is to eventually run a marathon. She wants to use a running app to track her progress, but none seems to incentivize her. Other running apps seem to have too many features, and she gets frustrated when all she wants to do is track her runs.
+[p] She decides to go for a smoothie after a run, and sees an ad for a new Booster Juice app where she can get free smoothies for completing goals. Allison downloads it immediately.
+[img] uploads/2021/11/teen-girl-exercising-on-bridge-royalty-free-image-665731682-1538148136-89x300.png | alt=
+[h6] research
+[p] Most marathon training plans range from 12 to 20 weeks. Beginning marathoners should aim to build their weekly mileage up to 50 miles over the four months leading up to race day.
+[p] - Yitka Winn, REI Running
+[p] We investigated a few running apps, such as Nike Run Club and Runkeeper. They both rely on the phone’s GPS to indicate the runner’s progress.
+[p] They’ve only recently incorporated treadmill running, however the user must add the workout in retroactively. Due to the nature of the app and the prospect of rewards, we decided that to avoid users from “cheating” all runs should be completed outside with the coordination of the phone’s GPS. This will be made clear during the onboarding process so users don’t have a different set of expectations.
+[img] uploads/2021/11/IMG_9165-622x1024.jpg | alt=
+[h6] moodboard
+[img] uploads/2021/11/moodboard.png | alt=
+[p] Some elements that stood out:
+[p] Colours are competing with each other
+[p] Iconic yellow needs to be incorporated somehow
+[p] Athleticism also needs to be incorporated—looked at running shoes with similar colour stories
+[p] A darker colour palette feels more sophisticated
+[h6] idea generation & inspiration
+[link] http://www.dribbble.com
+[p] We took a look at some other projects on sites such as dribbble to begin generating ideas and get the creative juices flowing.
+[img] uploads/2021/11/ideas.png | alt=
+[p] Some observations:
+[p] Use of gradients feels modern
+[p] light lines on dark background feels energetic
+[p] Use of dots to indicate progression through sequence works well
+[p] Monotone colour palette works to an extent, however if used too much it seems flat and uninviting
+[h6] industry survey
+[p] Nike Run App
+[img] uploads/2021/11/NIKE.png | alt=
+[p] We investigated the Nike Run App and noticed the following as it relates to our project:
+[p] Pro: Able to track mileage easily
+[p] Pro: Intuitive design
+[p] Pro: They use yellow!!!
+[p] Con: Extraneous features that may be unnecessary
+[p] Con: No “reward” feature
+[p] Con: too elaborate to mock up in XD
+[p] Starbucks mobile ordering
+[img] uploads/2021/11/starbs.png | alt=
+[p] We investigated the Starbucks app and noticed the following as it relates to our project:
+[p] Pro: Use of maps to find nearby locations is intuitive
+[p] Pro: Barcode system to redeem free food/drinks is relevant
+[p] Pro: use of stars to indicate reward
+[p] Con: not a running app–limitations on relevancy
+[p] Con: It would be too complicated to include entire menu like Starbucks does
+[h6] brand research
+[img] uploads/2021/11/brand-1.png | alt=
+[p] Booster Juice website on mobile:
+[li] They use gradients!
+[li] White text on purple background is successful
+[li] Clickable buttons are all different colours—not cohesive
+[li] All caps for everything except body text
+[h6] wireframes
+[p] During the wireframe stage, we wanted to prioritize login as users will be visiting the app upwards of 14 times; and only signing in once.
+[p] We also wanted to ideate on including some sort of progress bar to indicate how many rewards are left.
+[p] There is no onboarding at this stage.
+[img] uploads/2021/11/wireframes.png | alt=
+[p] Example screens
+[img] uploads/2021/11/wireframes2.png | alt=
+[h6] paper prototyping
+[img] uploads/2021/11/paper-prototyping.png | alt=
+[p] We chose to utilize paper prototyping as it is easier to mockup in illustrator and print off, as well as easier to utilize blank screens to alter as user testing progresses.
+[p] We also added onboarding to indicate what each icon represents, and included loading screens to indicate button responsiveness and notifications to indicate rewards.
+[h6] user testing
+[img] uploads/2021/11/usertesting3.png | alt=
+[p] Users also had difficulty with onboarding as the text and buttons were reversed.
+[p] Since buttons sizes were not consistent, they were seen as pop-ups, rather than clickable buttons.
+[p] Most users wanted to sign up using Facebook and Google, and so we included this in final iteration.
+[p] During the user testing of the paper prototypes, post-it notes were used to indicate where users had issues or were confused.
+[p] We discovered that one of the main issues was not realizing icons at bottom were clickable
+[img] uploads/2021/11/usertesting2.png | alt=
+[h6] user flow
+[p] The paper prototyping phase allowed us to determine the final flow, as depicted below.
+[img] uploads/2021/11/flow-1024x427.png | alt=
+[h6] brand standards
+[p] Even though this was a project that had no real ties to Booster Juice, we still wanted to maintain the brand standards so it was ‘recognizably Booster Juice.’ We used the colours from their brand standards guide, as well as similar typography.
+[img] uploads/2021/11/brand2.png | alt=
+[h6] iterations
+[p] As we progressed through the design phase, multiple iterations were made as we user tested and revised to perfect the user flow and the UI.
+[img] uploads/2021/11/iterations.png | alt=
+[p] For example, we forgot to include a pointer in the navigation toolbar to indicate what part of the app the user was on. This was caught during the testing phase and remedied quickly and efficiently.
+[img] uploads/2021/11/beforeandafter.png | alt=
+[h6] interactive prototype
+[img] uploads/2021/11/interactive-prototype.png | alt=
+[p] We spent a long time creating a fully interactive prototype to ensure that in the final stages of testing we were able to correct any issues or flaws.
+[h6] final mockups
+[img] uploads/2021/11/iPhone-XS-isometric-onfloor-Mockup-1024x832.png | alt=
+[h6] video walkthrough
+[embed] https://player.vimeo.com/video/313235663?autoplay=1&color&autopause=0&loop=0&muted=0&title=0&portrait=0&byline=0#t=
+[h6] works cited
+[link] http://www.boosterjuice.com
+[p] “Booster Juice.” Booster Juice Production, www.boosterjuice.com/.
+[link] http://dribbble.com/shots/4730476-Dark-Map-UI-iOS-Freebie
+[p] Dadiani, Luka. “Dark Map UI | IOS Freebie.” Dribbble, dribbble.com/shots/4730476-Dark-Map-UI-iOS-Freebie.
+[link] http://runkeeper.com
+[p] “Everyone. Every Run.” Runkeeper – Track Your Runs, Walks and More with Your IPhone or Android Phone, runkeeper.com/.
+[link] https://www.gettyimages.ca/search/photographer?family=creative&photographer=Martin+Novak
+[p] Getty. “Teen girl exercising on bridge – stock photo” Martin Novak, gettyimages.ca/detail/photo/teen-girl-exercising-on-bridge-royalty-free-image/665731682
+[p] Yitka Winn. “How to Train for a Marathon | REI Expert Advice.” REI, REI, rei.com/learn/expert-advice/training-for-your-first-marathon.html.
+[link] http://www.victorny.org/CivicAlerts.aspx?AID=680
+[p] “News Flash.” Programs | Victor, NY – Official Website, www.victorny.org/CivicAlerts.aspx?AID=680.
+[link] http://www.nike.com/ca/en_gb/c/nike-plus/running-app-gps
+[p] “Nike Running App for IPhone & Android.” NIKE, Inc.- Inspiration and Innovation for Every Athlete in the World., www.nike.com/ca/en_gb/c/nike-plus/running-app-gps.
+[link] http://itunes.apple.com/ca/app/starbucks/id331177714
+[p] Starbucks Coffee Company. “Starbucks.” App Store, Publisher: Disney Publishing Worldwide, 19 Mar. 2014, itunes.apple.com/ca/app/starbucks/id331177714.
+[link] http://dribbble.com/shots/5015648-Virtual-Currency-App-Trading-Wallet
+[p] Yiker. “Virtual Currency App – Trading Wallet.” Dribbble, dribbble.com/shots/5015648-Virtual-Currency-App-Trading-Wallet.
+[link] http://www.bittbox.com/culture/40-flat-iphone-app-user-interfaces
+[p] Wilson, Brant. “40 Examples of Flat IPhone App User Interfaces.” Bittbox, 30 May 2017, www.bittbox.com/culture/40-flat-iphone-app-user-interfaces.
+[p] back to top

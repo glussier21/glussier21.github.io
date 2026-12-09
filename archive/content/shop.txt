@@ -1,0 +1,22 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h2] Shop
+[h6] Looking for prints?
+[p] Check out my society6 page to purchase art prints, framed prints, and more.
+[p] Shop at society6
+[p] Can’t find what you’re looking for, or are interesting in purchasing an original?
+[p] Contact me at hello@gabriellelussier.com.
+[img] uploads/2021/11/words-so-soft-framed-prints-1-300x300.jpg | alt=
+[h6] Looking for my book of poetry?
+[p] Interested in purchasing Beautifully Broken?
+[p] Check out the links below to find out where you can purchase a copy of your own.
+[p] Shop beautifully broken on amazon
+[p] Shop beautifully broken at chapters
+[img] uploads/2021/11/41sRiviqZTL-198x300.jpg | alt=
+[p] If you are local to Edmonton, you can purchase a copy at the following locations:
+[link] http://audrey
+[p] Audrey’s Books
+[embed] https://maps.google.com/maps?q=audrey%27s%20books&t=m&z=14&output=embed&iwloc=near
+[link] http://tix
+[p] Tix on the square
+[embed] https://maps.google.com/maps?q=tix%20on%20the%20square&t=m&z=14&output=embed&iwloc=near

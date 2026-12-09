@@ -1,0 +1,139 @@
+[img] uploads/2021/01/gab.svg | alt=
+[p] Menu
+[h1] airbnb usability audit
+[li] Design, UI/UX, academic project
+[h4] Airbnb Usability Audit
+[p] This was a project during my Bachelor of Design to practice user testing, and to become more familiar with Jakob Nielsen’s 10 heuristics of web usability.
+[h6] purpose of the site
+[p] What does the site contain?
+[p] Airbnb contains all the tools necessary to book your ideal vacation, based off of the knowledge of locals, using their homes and recommendations. Airbnb’s mission statement is to “create a world where people can belong through healthy travel that is local, authentic, diverse, inclusive and sustainable.”
+[p] The site mainly contains booking tools, for either homes or experiences, and photos to go along with them. There are also features to help you become a host, however this feels secondary, as the website is primarily focused on the traveler and not the proprietor.
+[p] What are the site’s intended functions?
+[p] 1. To book time in another person’s home for the purpose of travel. 2. To book excursions with locals to discover the city in which you’re staying. 3. To become a host and earn money through short term rentals.
+[p] Who is the target audience?
+[p] There are two main target audiences:
+[p] 1. The traveller 2. The host
+[p] For the most part, since Airbnb is primarily used through their application or website, and so it is generally younger travellers who are more comfortable using an online platform for the majority of their bookings. For example, my parents were initially apprehensive about using Airbnb as they were concerned it wasn’t as reputable as a hotel, similar to their initial apprehension of using an Uber rather than a taxi.
+[h6] structure: user model
+[p] Navigation site map
+[p] First three tiers of Airbnb:
+[img] uploads/2021/11/navigationsitemap-1024x831.jpg | alt=
+[h6] user testing
+[p] Sample Krug usability tests (a total of 15 were performed, below are two examples of the methodology used.)
+[p] Task 1: Find out how many guests can stay in the “Studio in Large Garden at l’Oasis” in Casablanca house?
+[embed] https://player.vimeo.com/video/296673858?color&autopause=0&loop=0&muted=0&title=0&portrait=0&byline=0#t=
+[p] Task 2: Find out if ‘Feeling Samurai Soul” experience in Japan is available to book for March of this year.
+[embed] https://player.vimeo.com/video/296708313?color&autopause=0&loop=0&muted=0&title=0&portrait=0&byline=0#t=
+[p] User testing notes taken during the user tests:
+[img] uploads/2021/11/usertestingnotes.png | alt=
+[p] Sample user test flow: Emily
+[img] uploads/2021/11/emily-1024x491.png | alt=
+[p] Sample user test flow: Ben
+[img] uploads/2021/11/ben.png | alt=
+[p] Sample user test flow: Isabelle
+[img] uploads/2021/11/isabelle-1024x731.png | alt=
+[p] Notable slips or mistakes observed during user tests:
+[p] Menu title is not reflective of the most important information. This menu also houses the very important “Help” section, which is not at all apparent.
+[img] uploads/2021/11/Mask-Group-18.png | alt=
+[p] Users aren’t aware that by navigating to a specific listing, clicking the link opens up a new tab. On numerous occasions users attempted to use the browser’s back button, however it was greyed out since it was a new tab, and they were initially confused.
+[img] uploads/2021/11/Mask-Group-19.png | alt=
+[p] Search engine is not optimized for the site. There are numerous experiences in japan with the word “samurai” in their name, however upon searching “japan samurai” no search results come up.
+[img] uploads/2021/11/Image-35-1024x450.png | alt=
+[p] By clicking on the airbnb logo on the top left corner the user is able to navigate back to the home screen. However, this is not immediately apparent, and there is no “Home” button for non-familiar users.
+[img] uploads/2021/11/Image-36.png | alt=
+[p] Search bar terminology confused a few users, who thought they were supposed to search for the suggested location.
+[img] uploads/2021/11/Image-37-1024x102.png | alt=
+[p] The footer is only available by clicking on the menu title which is not intuitive, as most sites have their footer on the very bottom of the site. Since airbnb has no “end” (it infinitely scrolls) users kept scrolling to find the footer, and became frustrated when they were unable to find it.
+[img] uploads/2021/11/Image-38-1024x288.png | alt=
+[p] Users were frustrated when they couldn’t find the help section, and when they did, they needed to navigate to an entirely different section of the site, with no clear way to return where they came from.
+[img] uploads/2021/11/Image-34-518x1024.png | alt=
+[h6] 10 point heuristic evaluation
+[h4] 1
+[p] Visibilty of system status
+[p] Read more about this heuristic
+[p] The system should always keep users informed about what is going on, through appropriate feedback within reasonable time.
+[p] My observations
+[p] Airbnb does this in a few ways. For example, upon loading the initial page three blue dots appear one after the other signifying something is loading, rather than just showing a blank screen. However, when searching a specific location such as “Canada” there is no loading icon and you are met with a white page with blank icons until the full page loads. This could cause some confusion if the user has a slow internet speed.
+[img] uploads/2021/11/Mask-Group-20.png | alt=
+[h4] 2
+[p] Match between system & real world
+[p] Read more about this heuristic
+[p] The system should speak the users’ language, with words, phrases and concepts familiar to the user, rather than system-oriented terms. Follow real-world conventions, making information appear in a natural and logical order.
+[p] My observations
+[p] Airbnb does this fairly well, with using common language such as “Home,” “Invite friends,” and “Airbnb for work.” However, on the search bar if you haven’t typed anything in and have been scrolling for some time, a prompt appears that says “Try ‘Seoul’” or other destination. When you reload the page it originally says “search” but then quickly flips through random destinations such as “Try San Diego” which could be confusing to the user.
+[img] uploads/2021/11/Image-40-1024x630.png | alt=
+[h4] 3
+[p] User control & freedom
+[p] Read more about this heuristic
+[p] Users often choose system functions by mistake and will need a clearly marked “emergency exit” to leave the unwanted state without having to go through an extended dialogue. Support undo and redo.
+[p] My observations
+[p] I didn’t want to go too far as I was scared that I would accidentally book something using my PayPal account—it was too easy to book something without double checking. Plus, airbnb has some pretty strict cancellation policies, and so I wanted to make sure I didn’t actually lose any money. It doesn’t appear that there is a “clearly marked exit sign.” However, none of my users attempted to book anything either, and so it’s possible there is one, just that it’s not immediately apparent.
+[img] uploads/2021/11/Image-41-1024x872.png | alt=
+[h4] 4
+[p] Consistency & standards
+[p] Read more about this heuristic
+[p] Users should not have to wonder whether different words, situations, or actions mean the same thing. Follow platform conventions.
+[p] My observations
+[p] Airbnb uses consistent language across the platform, using the term “experiences” for everything except restaurants and concerts. However there isn’t really a “back” button or any buttons really—just photos to click on. The use of arrows to scroll through photos is consistent as well. There are also hearts in the top right corner that can be used once the user is signed in and can “favourite” different locations.
+[img] uploads/2021/11/Image-42-1024x495.png | alt=
+[h4] 5
+[p] Error prevention
+[p] Read more about this heuristic
+[p] Even better than good error messages is a careful design which prevents a problem from occurring in the first place.
+[p] My observations
+[p] One thing that was nice was that if I tried logging in with an email address that was not tied to an account, rather than Airbnb telling me the password/account was incorrect, it specified which was the problem.
+[img] uploads/2021/11/Image-43-703x1024.png | alt=
+[h4] 6
+[p] Recognition rather than recall
+[p] Read more about this heuristic
+[p] Make objects, actions, and options visible. The user should not have to remember information from one part of the dialogue to another. Instructions for use of the system should be visible or easily retrievable whenever appropriate.
+[p] My observations
+[p] One thing I appreciated about Airbnb was that after navigating away from the website, it saved my recent searches, so I could easily go back to where I had been looking. Even without typing anything, possibilities popped up that I had recently looked for.
+[img] uploads/2021/11/Image-44-1024x739.png | alt=
+[h4] 7
+[p] Flexibilty & efficiency of use
+[p] Read more about this heuristic
+[p] Accelerators—unseen by the novice user—may often speed up the interaction for the expert user such that the system can cater to both inexperienced and experienced users. Allow users to tailor frequent actions.
+[p] My observations
+[p] This bottom navigational tool is only accesible by clicking on “terms, privacy, currency and more” which isn’t exactly the most obvious solution. It does a good job of hiding complex information, but isn’t very easy to find.
+[img] uploads/2021/11/Image-45.png | alt=
+[h4] 8
+[p] Aesthetic & minimalist design
+[p] Read more about this heuristic
+[p] Dialogues should not contain information which is irrelevant or rarely needed. Every extra unit of information in a dialogue competes with the relevant units of information and diminishes their relative visibility.
+[p] My observations
+[p] I would argue that Airbnb is not as minimialist as it could be. Even having a landing page that isn’t too busy would be nice. The main page is almost like an infinite scroll, with endless possibilities of where you can go, experiences you can go on, etc. One thing I found in my user testing was that individuals would just keep scrolling, scrolling, scrolling without clicking or navigating around the website at all, similar to pinterest, as they were bombarded with so much information it was impossible to process it all.
+[img] uploads/2021/11/Image-46-1024x594.png | alt=
+[h4] 9
+[p] Help users recognize, diagnose & recover from errors
+[p] Read more about this heuristic
+[p] Error messages should be expressed in plain language (no codes), precisely indicate the problem, and constructively suggest a solution.
+[p] My observations
+[p] While Airbnb may seem simple on the service, it has a lot going on in terms of ways you can search, different types of booking, navigating the booking process, etc. When I deliberately typed in a false hyperlink the message was quite immediately clear: “Oops, we can’t seem to find what you’re looking for.” I like this method, as it makes it seem as though it’s Airbnb’s fault that you’re in a non-functional area of the site. It could have quite easily said “This page doesn’t exist” or “The server stopped responding.” By using familiar language and making it appear as though it’s their responsibility and not the user’s, it reduces irritation and makes the user more comfortable.
+[img] uploads/2021/11/Image-47-751x1024.png | alt=
+[h4] 10
+[p] Help & documentation
+[p] Read more about this heuristic
+[p] Even though it is better if the system can be used without documentation, it may be necessary to provide help and documentation. Any such information should be easy to search, focused on the user’s task, list concrete steps to be carried out, and not be too large.
+[p] My observations
+[p] Airbnb actually has quite an extensive help section, however it is a little hard to find. You have to choose the “see more” option on the bottom, and only then is the help section clickable. Also, the help section is only personalized once you log in, based on your recent searches.
+[img] uploads/2021/11/Image-48-1024x748.png | alt=
+[h6] Pain points and recommendations
+[li] No results for something that is currently on the website. I actually got quite frustrated trying to find experiences that were specific to Guatemala, and I wasn’t even able to find experiences in Guatemala city. The search function is not intuitive at all.
+[li] Wasn’t even searching for New Zealand—search populated for no reason. On multiple occasions seemingly random locations would populate leaving me confused, and unsure of how to navigate back to what I was searching for.
+[li] Searching Guatemala automatically brings you to Guatemala city, and not other cities in the country. Being unfamiliar with a place, it would be a nice feature to be able to see popular destinations in different countries. For example, searching “Guatemala” should bring you to popular destinations, rather than bringing you directly to the city by the same name. This is inconsistent throughout the website, since by searching “Canada” you are immediately brought to popular Canadian experiences, however you are still not shown popular destinations.
+[li] Searching for “experience” somehow brings you directly to experiences in Seattle, even though there was no prior search. For whatever reason, when you search the word “Experience” to maybe show some featured or popular experiences on Airbnb, it brings you directly to Seattle, and no other location which is counter-intuitive.
+[li] By misspelling Guatemala there is no suggested autocorrect, and the site that it found most similar is completely different. By spelling Guatemala with three “A”s rather than an E, there is no “did you mean” or “suggested spelling” feature. Instead, it brings you to Guatape, which is entirely different than the spelling that was attempted.
+[li] Does not suggest searches relevant to the search terms. When you start typing a location, it would be nice to have suggestions populate, for example when typing Canada, it would show relevant cities in the suggested search below, rather than recent searches which aren’t relevant anymore.
+[li] When “experience” is highlighted, as soon as you enter a search term it disappears. I was struggling when attempting to search for experiences in Guatemala. I would click in the search bar, highlight “Experience” however as soon as I started typing, the highlighted experience button disappeared, and I was left searching for homes or general locations again, which was infuriating! I ended up not being able to search for any experiences in Guatemala whatsoever.
+[h6] Proposed designs
+[p] Below are two examples of designs that seek to resolve the primary issues mentioned above:
+[p] Improved autocorrect feature (original):
+[img] uploads/2021/11/Image-56-1024x498.png | alt=
+[p] Improved autocorrect feature (proposed):
+[img] uploads/2021/11/Image-57-1024x484.png | alt=
+[p] Suggested search (original):
+[img] uploads/2021/11/Image-53.png | alt=
+[p] Suggested search (proposed):
+[img] uploads/2021/11/Image-55.png | alt=
+[p] That concludes this case study! Thanks so much for reading.
